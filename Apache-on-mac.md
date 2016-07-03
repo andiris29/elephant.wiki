@@ -1,8 +1,9 @@
-### Update httpd.conf
+### Config httpd.conf
 
 `/private/etc/apache2/httpd.conf`
 
-`ServerName localhost`
+* `ServerName localhost`
+* `DocumentRoot "/Library/WebServer/Documents"`
 
 ### Start server
 ```
