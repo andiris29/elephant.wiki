@@ -2,8 +2,9 @@
 
 `/private/etc/apache2/httpd.conf`
 
-* `ServerName localhost`
-* `DocumentRoot "/Library/WebServer/Documents"`
+* `#ServerName www.example.com:80` > `ServerName localhost`
+* `DocumentRoot "/Library/WebServer/Documents"` > `DocumentRoot "/xxx"`
+* `User _www` > `User i068020`
 
 ### Start server
 ```
