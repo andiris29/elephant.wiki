@@ -8,3 +8,10 @@ $ git config --global core.preloadindex true
 $ git config --global core.fscache true
 $ git config --global gc.auto 256
 ```
+
+### Github in GFW
+
+* hosts
+```
+151.101.72.249 github.global.ssl.fastly.net
+```
